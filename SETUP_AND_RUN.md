@@ -1,6 +1,6 @@
-# Tohfawala CRM — Quickstart & User Guide
+# Maimoon Enterprise CRM — Quickstart & User Guide
 
-Welcome to the **Tohfawala WhatsApp CRM**! This guide covers everything you need to set up the database, configure environment variables, start the development server, and use all features.
+Welcome to the **Maimoon Enterprise WhatsApp CRM**! This guide covers everything you need to set up the database, configure environment variables, start the development server, and use all features.
 
 ---
 
@@ -15,16 +15,19 @@ Welcome to the **Tohfawala WhatsApp CRM**! This guide covers everything you need
 ## 2. Environment Configuration
 
 1. Navigate to the `crm` folder:
+
    ```bash
    cd crm
    ```
 
 2. Copy the sample environment file to `.env.local`:
+
    ```bash
    cp .env.local.example .env.local
    ```
 
 3. Fill in your credentials in `.env.local`:
+
    ```env
    # Supabase Configuration (from Supabase Project Settings -> API)
    NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
@@ -87,17 +90,20 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
 ## 6. Feature Walkthrough & Usage Guide
 
 ### 🔐 1. Authentication & Role-Based Access
+
 - **Login**: Visit `/auth/login` and sign in with your email and password.
 - **Role Detection**: The system dynamically shows admin options (User Management, Template Approval, Campaign Review) to admins, while giving salespeople streamlined views.
 - **Dark Mode**: Toggle light/dark mode using the theme switch in the top navigation bar.
 
 ### 📊 2. Dashboard (`/dashboard`)
+
 - **Key Performance Indicators (KPIs)**: Total Customers, Active Chats, Active Campaigns, Unread Replies, Follow-ups Today, Overdue Follow-ups.
 - **Sales Pipeline Funnel**: Quick counts of customers across `New Reply`, `Interested`, `Quotation`, `Negotiation`, `Won`, and `Lost`.
 - **Today's Follow-ups**: Quick preview of pending tasks with 1-click status actions.
 - **Recent Conversations**: Quick list of active WhatsApp discussions.
 
 ### 👥 3. Customers Module (`/customers`)
+
 - **Customer List**: Filter by Status, Salesperson, Tags, Search by name/company/phone.
 - **Add Customer (`/customers/add`)**: Create a customer with multiple phone numbers, company, city, tags, notes, and status.
 - **Edit Customer (`/customers/[id]/edit`)**: Update customer details and manage secondary phone numbers.
@@ -109,6 +115,7 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
   4. Batch execution with error summary download.
 
 ### 🔍 4. Customer 360 View (`/customers/[id]`)
+
 - **Header**: Status badge with direct status change dropdown, salesperson assignment, tags.
 - **6 Dedicated Tabs**:
   1. **Overview**: Key customer info and metadata.
@@ -119,6 +126,7 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
   6. **Campaigns**: History of campaigns sent to this customer.
 
 ### 💬 5. WhatsApp Inbox (`/whatsapp/inbox`)
+
 - **3-Panel Layout**:
   - **Left**: Conversation list with filters (`All`, `Unread`, `Assigned to Me`).
   - **Center**: Real-time chat view, inbound/outbound bubbles, delivery status indicators (`sent`, `delivered`, `read`), and file attachment capability.
@@ -126,6 +134,7 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
 - **Real-time Sync**: Automatically listens to incoming messages via Supabase Realtime channels.
 
 ### 🚀 6. WhatsApp Campaigns (`/whatsapp/campaigns`)
+
 - **Templates (`/whatsapp/campaigns/templates`)**:
   - Salespeople create draft templates with merge placeholders (e.g. `{{name}}`, `{{company}}`).
   - Admins approve or reject templates.
@@ -138,11 +147,13 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
 - **Campaign Analytics (`/whatsapp/campaigns/[id]/analytics`)**: Real-time funnel displaying Sent, Delivered, Read, Replied, and Failed metrics.
 
 ### ⏰ 7. Follow-ups Management (`/follow-ups`)
+
 - **Filter Tabs**: View `All`, `Today`, `Upcoming`, `Overdue`, or `Completed`.
 - **Create Follow-up**: Pick customer, date, time, priority (`Low`, `Medium`, `High`), and reminder window.
 - **Actions**: Mark complete, reopen, or reassign to another salesperson.
 
 ### 📈 8. Reports & Analytics (`/reports`)
+
 - **Campaign Reports**: Delivery rates, read rates, and reply attribution.
 - **Customer Status Report**: Sales funnel conversion rates and status distributions.
 - **Follow-up Report**: Completion vs overdue rates by salesperson.
@@ -150,6 +161,7 @@ Open your browser at [http://localhost:3000](http://localhost:3000). You will be
 - **CSV Export**: 1-click download of all report tables via PapaParse.
 
 ### ⚙️ 9. Settings (`/settings`)
+
 - **User Management (`/settings/users`)**: Admins can view users, assign `admin` / `salesperson` roles, and toggle active status.
 - **Tag Management (`/settings/tags`)**: Create and organize tags with customer usage counts.
 

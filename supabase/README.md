@@ -1,20 +1,20 @@
-# Tohfawala CRM — Supabase Migrations
+# Maimoon Enterprise CRM — Supabase Migrations
 
-This directory contains all PostgreSQL migration files for the Tohfawala CRM.  
+This directory contains all PostgreSQL migration files for the Maimoon Enterprise CRM.  
 They must be applied **in order** (numerically) against your Supabase project.
 
 ---
 
 ## Migration Files
 
-| File | Description |
-|------|-------------|
-| [`001_users_and_profiles.sql`](./migrations/001_users_and_profiles.sql) | `public.profiles` table, RLS policies, auto-create-profile trigger on auth signup, `set_updated_at()` helper trigger |
-| [`002_customers.sql`](./migrations/002_customers.sql) | `customers`, `customer_phones`, `whatsapp_identities`, `customer_status_history`, `tags`, `customer_tags`, `import_jobs` |
-| [`003_conversations_and_messages.sql`](./migrations/003_conversations_and_messages.sql) | `conversations`, `messages` (with deferred campaign FK columns), `message_media` |
-| [`004_campaigns.sql`](./migrations/004_campaigns.sql) | `whatsapp_templates`, `campaigns`, `campaign_recipients`, `campaign_media`, then adds FK constraints back to `messages` |
-| [`005_followups_notes_activities.sql`](./migrations/005_followups_notes_activities.sql) | `followups`, `notes`, `activities` |
-| [`006_views_and_helpers.sql`](./migrations/006_views_and_helpers.sql) | Read-only views: `dashboard_stats`, `pipeline_counts`, `campaign_analytics` |
+| File                                                                                    | Description                                                                                                              |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| [`001_users_and_profiles.sql`](./migrations/001_users_and_profiles.sql)                 | `public.profiles` table, RLS policies, auto-create-profile trigger on auth signup, `set_updated_at()` helper trigger     |
+| [`002_customers.sql`](./migrations/002_customers.sql)                                   | `customers`, `customer_phones`, `whatsapp_identities`, `customer_status_history`, `tags`, `customer_tags`, `import_jobs` |
+| [`003_conversations_and_messages.sql`](./migrations/003_conversations_and_messages.sql) | `conversations`, `messages` (with deferred campaign FK columns), `message_media`                                         |
+| [`004_campaigns.sql`](./migrations/004_campaigns.sql)                                   | `whatsapp_templates`, `campaigns`, `campaign_recipients`, `campaign_media`, then adds FK constraints back to `messages`  |
+| [`005_followups_notes_activities.sql`](./migrations/005_followups_notes_activities.sql) | `followups`, `notes`, `activities`                                                                                       |
+| [`006_views_and_helpers.sql`](./migrations/006_views_and_helpers.sql)                   | Read-only views: `dashboard_stats`, `pipeline_counts`, `campaign_analytics`                                              |
 
 ---
 
@@ -74,8 +74,8 @@ supabase db reset
 
 ## Key Design Decisions
 
-- **RLS enabled on every table.** All policies require `auth.role() = 'authenticated'` at minimum.  
-- **Admin-only mutations** (e.g., template approval, profile management) check `profiles.role = 'admin'` inside the policy.  
-- **Deferred FKs:** `messages.campaign_id` and `messages.attributed_campaign_id` are plain `uuid` columns in migration `003` and their `FOREIGN KEY` constraints are added in migration `004` (after `campaigns` is created).  
-- **`set_updated_at()` trigger** is defined once in `001` and reused by every table that has an `updated_at` column.  
+- **RLS enabled on every table.** All policies require `auth.role() = 'authenticated'` at minimum.
+- **Admin-only mutations** (e.g., template approval, profile management) check `profiles.role = 'admin'` inside the policy.
+- **Deferred FKs:** `messages.campaign_id` and `messages.attributed_campaign_id` are plain `uuid` columns in migration `003` and their `FOREIGN KEY` constraints are added in migration `004` (after `campaigns` is created).
+- **`set_updated_at()` trigger** is defined once in `001` and reused by every table that has an `updated_at` column.
 - **Views are not RLS-protected** — ensure they are queried only via authenticated server-side clients or wrap them in security-definer functions if needed.

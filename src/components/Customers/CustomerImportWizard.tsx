@@ -542,7 +542,7 @@ export function CustomerImportWizard() {
               <strong className="text-foreground">
                 {importedCount} customers
               </strong>{" "}
-              to Tohfawala CRM.
+              to Maimoon Enterprise CRM.
             </p>
             <div className="pt-4 flex justify-center gap-3">
               <Link href="/customers">

@@ -1,4 +1,4 @@
-# Tohfawala CRM — Design System
+# Maimoon Enterprise CRM — Design System
 
 > Primary brand color: **#9d2b2b** (deep burgundy red)
 > Theme: **dark only**, with white text and near-black surfaces
@@ -9,65 +9,65 @@
 
 ### 1.1 Brand Colors
 
-| Name | Hex | Usage |
-|------|-----|-------|
-| **Primary** | `#9d2b2b` | Buttons, links, active states, accents |
-| **Primary Dark** | `#7a2121` | Hover states, pressed |
-| **Primary Light** | `#c95353` | Light backgrounds, subtle accents |
-| **Primary 50** | `#fef2f2` | Lightest tint (backgrounds) |
-| **Primary 100** | `#ffe0e0` | Tint (borders, subtle highlights) |
-| **Primary 200** | `#ffbdbd` | Mid tint |
-| **Primary 300** | `#ff9b9b` | Mid tint |
-| **Primary 400** | `#ff7979` | Mid tint |
-| **Primary 500** | `#ff5656` | Base tint |
-| **Primary 600** | `#e53434` | Slightly darker |
-| **Primary 700** | `#cc1f1f` | Darker shade |
-| **Primary 800** | `#b30a0a` | Dark shade |
-| **Primary 900** | `#9d2b2b` | Darkest shade (brand primary) |
-| **White** | `#ffffff` | Text on red, backgrounds |
-| **Near Black** | `#0a0a0a` | Primary text |
-| **Dark Gray** | `#2d2d2d` | Secondary text |
-| **Gray** | `#6b7280` | Muted text, placeholders |
-| **Light Gray** | `#e5e7eb` | Borders, dividers |
-| **Very Light Gray** | `#f3f4f6` | Background |
-| **Success** | `#10b981` | Status: delivered, completed |
-| **Success Light** | `#d1fae5` | Success backgrounds |
-| **Warning** | `#f59e0b` | Status: pending, in progress |
-| **Warning Light** | `#fef3c7` | Warning backgrounds |
-| **Error** | `#ef4444` | Status: failed, error |
-| **Error Light** | `#fee2e2` | Error backgrounds |
-| **Info** | `#3b82f6` | Status: new, unread |
-| **Info Light** | `#dbeafe` | Info backgrounds |
+| Name                | Hex       | Usage                                  |
+| ------------------- | --------- | -------------------------------------- |
+| **Primary**         | `#9d2b2b` | Buttons, links, active states, accents |
+| **Primary Dark**    | `#7a2121` | Hover states, pressed                  |
+| **Primary Light**   | `#c95353` | Light backgrounds, subtle accents      |
+| **Primary 50**      | `#fef2f2` | Lightest tint (backgrounds)            |
+| **Primary 100**     | `#ffe0e0` | Tint (borders, subtle highlights)      |
+| **Primary 200**     | `#ffbdbd` | Mid tint                               |
+| **Primary 300**     | `#ff9b9b` | Mid tint                               |
+| **Primary 400**     | `#ff7979` | Mid tint                               |
+| **Primary 500**     | `#ff5656` | Base tint                              |
+| **Primary 600**     | `#e53434` | Slightly darker                        |
+| **Primary 700**     | `#cc1f1f` | Darker shade                           |
+| **Primary 800**     | `#b30a0a` | Dark shade                             |
+| **Primary 900**     | `#9d2b2b` | Darkest shade (brand primary)          |
+| **White**           | `#ffffff` | Text on red, backgrounds               |
+| **Near Black**      | `#0a0a0a` | Primary text                           |
+| **Dark Gray**       | `#2d2d2d` | Secondary text                         |
+| **Gray**            | `#6b7280` | Muted text, placeholders               |
+| **Light Gray**      | `#e5e7eb` | Borders, dividers                      |
+| **Very Light Gray** | `#f3f4f6` | Background                             |
+| **Success**         | `#10b981` | Status: delivered, completed           |
+| **Success Light**   | `#d1fae5` | Success backgrounds                    |
+| **Warning**         | `#f59e0b` | Status: pending, in progress           |
+| **Warning Light**   | `#fef3c7` | Warning backgrounds                    |
+| **Error**           | `#ef4444` | Status: failed, error                  |
+| **Error Light**     | `#fee2e2` | Error backgrounds                      |
+| **Info**            | `#3b82f6` | Status: new, unread                    |
+| **Info Light**      | `#dbeafe` | Info backgrounds                       |
 
 ### 1.2 Status Color Mapping
 
-| CRM Status | Color (text) | Color (bg) |
-|------------|-------------|------------|
-| `New Reply` | `#3b82f6` (blue) | `#dbeafe` |
-| `Interested` | `#10b981` (green) | `#d1fae5` |
-| `Quotation` | `#f59e0b` (amber) | `#fef3c7` |
-| `Negotiation` | `#8b5cf6` (purple) | `#ede9fe` |
-| `Won` | `#10b981` (green) | `#d1fae5` |
-| `Lost` | `#ef4444` (red) | `#fee2e2` |
-| `Unread` | `#ef4444` (red) | `#fee2e2` |
-| `Overdue` | `#ef4444` (red) | `#fee2e2` |
+| CRM Status    | Color (text)       | Color (bg) |
+| ------------- | ------------------ | ---------- |
+| `New Reply`   | `#3b82f6` (blue)   | `#dbeafe`  |
+| `Interested`  | `#10b981` (green)  | `#d1fae5`  |
+| `Quotation`   | `#f59e0b` (amber)  | `#fef3c7`  |
+| `Negotiation` | `#8b5cf6` (purple) | `#ede9fe`  |
+| `Won`         | `#10b981` (green)  | `#d1fae5`  |
+| `Lost`        | `#ef4444` (red)    | `#fee2e2`  |
+| `Unread`      | `#ef4444` (red)    | `#fee2e2`  |
+| `Overdue`     | `#ef4444` (red)    | `#fee2e2`  |
 
 ### 1.3 Dark Theme Tokens
 
-| Element | Value |
-|---------|-------|
-| `--background` | `#0a0a0a` |
-| `--foreground` | `#f9fafb` |
-| `--card` | `#1a1a1a` |
-| `--card-foreground` | `#f9fafb` |
-| `--primary` | `#9d2b2b` |
+| Element                | Value     |
+| ---------------------- | --------- |
+| `--background`         | `#0a0a0a` |
+| `--foreground`         | `#f9fafb` |
+| `--card`               | `#1a1a1a` |
+| `--card-foreground`    | `#f9fafb` |
+| `--primary`            | `#9d2b2b` |
 | `--primary-foreground` | `#ffffff` |
-| `--muted` | `#1e1e1e` |
-| `--muted-foreground` | `#9ca3af` |
-| `--border` | `#374151` |
-| `--input` | `#374151` |
-| `--sidebar` | `#151515` |
-| `--sidebar-border` | `#374151` |
+| `--muted`              | `#1e1e1e` |
+| `--muted-foreground`   | `#9ca3af` |
+| `--border`             | `#374151` |
+| `--input`              | `#374151` |
+| `--sidebar`            | `#151515` |
+| `--sidebar-border`     | `#374151` |
 
 ---
 
@@ -84,25 +84,25 @@ Font Family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
 
 ### 2.2 Font Sizes (Tailwind Scale)
 
-| Class | Size | Line Height | Usage |
-|-------|------|-------------|-------|
-| `text-xs` | 0.75rem (12px) | 1rem | Captions, labels |
-| `text-sm` | 0.875rem (14px) | 1.25rem | Body small, helper text |
-| `text-base` | 1rem (16px) | 1.5rem | Body standard |
-| `text-lg` | 1.125rem (18px) | 1.75rem | Body large |
-| `text-xl` | 1.25rem (20px) | 1.75rem | Section headers |
-| `text-2xl` | 1.5rem (24px) | 2rem | Page headers |
-| `text-3xl` | 1.875rem (30px) | 2.25rem | Page titles |
-| `text-4xl` | 2.25rem (36px) | 2.5rem | Hero/brand |
+| Class       | Size            | Line Height | Usage                   |
+| ----------- | --------------- | ----------- | ----------------------- |
+| `text-xs`   | 0.75rem (12px)  | 1rem        | Captions, labels        |
+| `text-sm`   | 0.875rem (14px) | 1.25rem     | Body small, helper text |
+| `text-base` | 1rem (16px)     | 1.5rem      | Body standard           |
+| `text-lg`   | 1.125rem (18px) | 1.75rem     | Body large              |
+| `text-xl`   | 1.25rem (20px)  | 1.75rem     | Section headers         |
+| `text-2xl`  | 1.5rem (24px)   | 2rem        | Page headers            |
+| `text-3xl`  | 1.875rem (30px) | 2.25rem     | Page titles             |
+| `text-4xl`  | 2.25rem (36px)  | 2.5rem      | Hero/brand              |
 
 ### 2.3 Font Weights
 
-| Class | Weight | Usage |
-|-------|--------|-------|
-| `font-normal` | 400 | Body text |
-| `font-medium` | 500 | Labels, table headers |
-| `font-semibold` | 600 | Section headers, button text |
-| `font-bold` | 700 | Page titles, emphasis |
+| Class           | Weight | Usage                        |
+| --------------- | ------ | ---------------------------- |
+| `font-normal`   | 400    | Body text                    |
+| `font-medium`   | 500    | Labels, table headers        |
+| `font-semibold` | 600    | Section headers, button text |
+| `font-bold`     | 700    | Page titles, emphasis        |
 
 ### 2.4 Typography Patterns
 
@@ -134,17 +134,17 @@ Font Family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
 
 Uses default Tailwind spacing scale:
 
-| Class | Pixels |
-|-------|--------|
-| `sp-1` | 4px |
-| `sp-2` | 8px |
-| `sp-3` | 12px |
-| `sp-4` | 16px |
-| `sp-5` | 20px |
-| `sp-6` | 24px |
-| `sp-8` | 32px |
-| `sp-10` | 40px |
-| `sp-12` | 48px |
+| Class   | Pixels |
+| ------- | ------ |
+| `sp-1`  | 4px    |
+| `sp-2`  | 8px    |
+| `sp-3`  | 12px   |
+| `sp-4`  | 16px   |
+| `sp-5`  | 20px   |
+| `sp-6`  | 24px   |
+| `sp-8`  | 32px   |
+| `sp-10` | 40px   |
+| `sp-12` | 48px   |
 
 ### 3.2 Layout Spacing
 
@@ -169,13 +169,13 @@ Uses default Tailwind spacing scale:
 
 ## 4. Border Radius
 
-| Class | Pixels | Usage |
-|-------|--------|-------|
-| `radius-sm` | 4px | Small elements (tags, badges) |
-| `radius-md` | 8px | Cards, inputs |
-| `radius-lg` | 12px | Modal dialogs |
-| `radius-xl` | 16px | Large cards |
-| `radius-full` | 9999px | Pills, circular buttons |
+| Class         | Pixels | Usage                         |
+| ------------- | ------ | ----------------------------- |
+| `radius-sm`   | 4px    | Small elements (tags, badges) |
+| `radius-md`   | 8px    | Cards, inputs                 |
+| `radius-lg`   | 12px   | Modal dialogs                 |
+| `radius-xl`   | 16px   | Large cards                   |
+| `radius-full` | 9999px | Pills, circular buttons       |
 
 Tailwind classes: `rounded-sm`, `rounded`, `rounded-md`, `rounded-lg`, `rounded-xl`, `rounded-full`
 
@@ -208,6 +208,7 @@ Tailwind classes: `rounded-sm`, `rounded`, `rounded-md`, `rounded-lg`, `rounded-
 ```
 
 Variants via `class-variance-authority`:
+
 - `primary` (red background)
 - `secondary` (border + gray)
 - `ghost` (transparent, subtle hover)
@@ -264,15 +265,21 @@ Variants via `class-variance-authority`:
 <table className="w-full">
   <thead>
     <tr className="border-b border-border">
-      <th className="text-left py-3 px-4 text-xs font-medium text-gray-500 uppercase">Customer</th>
-      <th className="text-left py-3 px-4 text-xs font-medium text-gray-500 uppercase">Status</th>
+      <th className="text-left py-3 px-4 text-xs font-medium text-gray-500 uppercase">
+        Customer
+      </th>
+      <th className="text-left py-3 px-4 text-xs font-medium text-gray-500 uppercase">
+        Status
+      </th>
     </tr>
   </thead>
   <tbody>
     <tr className="border-b border-border hover:bg-muted/50">
       <td className="py-3 px-4">ABC Pvt Ltd</td>
       <td className="py-3 px-4">
-        <span className="inline-flex px-2 py-0.5 rounded text-xs bg-primary-100 text-primary-800">New</span>
+        <span className="inline-flex px-2 py-0.5 rounded text-xs bg-primary-100 text-primary-800">
+          New
+        </span>
       </td>
     </tr>
   </tbody>
@@ -340,17 +347,19 @@ Settings
 
 ### 6.2 Sidebar Item States
 
-| State | Styling |
-|-------|---------|
-| Default | `text-gray-600 hover:bg-muted hover:text-foreground` |
-| Active | `bg-primary/10 text-primary font-medium` |
-| Disabled | `text-gray-400 cursor-not-allowed` |
+| State    | Styling                                              |
+| -------- | ---------------------------------------------------- |
+| Default  | `text-gray-600 hover:bg-muted hover:text-foreground` |
+| Active   | `bg-primary/10 text-primary font-medium`             |
+| Disabled | `text-gray-400 cursor-not-allowed`                   |
 
 ### 6.3 Breadcrumbs
 
 ```tsx
 <nav className="flex items-center space-x-2 text-sm text-gray-500 mb-4">
-  <Link href="/customers" className="hover:text-foreground">Customers</Link>
+  <Link href="/customers" className="hover:text-foreground">
+    Customers
+  </Link>
   <ChevronRight className="h-4 w-4" />
   <span className="text-foreground">ABC Pvt Ltd</span>
 </nav>
@@ -405,14 +414,14 @@ Salesperson reply:
 
 ### 8.1 Breakpoints
 
-| Class | Min Width | Usage |
-|-------|-----------|-------|
-| (default) | — | Mobile (stacked) |
-| `sm:` | 640px | Tablet portrait |
-| `md:` | 768px | Tablet landscape |
-| `lg:` | 1024px | Desktop |
-| `xl:` | 1280px | Wide desktop |
-| `2xl:` | 1536px | Full content |
+| Class     | Min Width | Usage            |
+| --------- | --------- | ---------------- |
+| (default) | —         | Mobile (stacked) |
+| `sm:`     | 640px     | Tablet portrait  |
+| `md:`     | 768px     | Tablet landscape |
+| `lg:`     | 1024px    | Desktop          |
+| `xl:`     | 1280px    | Wide desktop     |
+| `2xl:`    | 1536px    | Full content     |
 
 ### 8.2 Mobile Patterns
 
@@ -429,35 +438,35 @@ Salesperson reply:
 
 ### 9.1 Icon Sizes
 
-| Class | Pixels | Usage |
-|-------|--------|-------|
-| `h-3 w-3` | 12px | Inline badges |
-| `h-4 w-4` | 16px | Buttons, table cells |
-| `h-5 w-5` | 20px | Sidebar icons |
-| `h-6 w-6` | 24px | Page headers |
+| Class     | Pixels | Usage                |
+| --------- | ------ | -------------------- |
+| `h-3 w-3` | 12px   | Inline badges        |
+| `h-4 w-4` | 16px   | Buttons, table cells |
+| `h-5 w-5` | 20px   | Sidebar icons        |
+| `h-6 w-6` | 24px   | Page headers         |
 
 ### 9.2 Common Icons Used
 
-| Purpose | Icon |
-|---------|------|
-| Customers | `Users` |
+| Purpose        | Icon            |
+| -------------- | --------------- |
+| Customers      | `Users`         |
 | WhatsApp Inbox | `MessageCircle` |
-| Campaigns | `Send` |
-| Follow-ups | `Calendar` |
-| Reports | `BarChart3` |
-| Settings | `Settings` |
-| Add | `Plus` |
-| Edit | `Pencil` |
-| Delete/Archive | `Trash2` |
-| Search | `Search` |
-| Filter | `Filter` |
-| Checkmark | `Check` |
-| Cross/Cancel | `X` |
-| Calendar | `Calendar` |
-| Clock | `Clock` |
-| Exclamation | `AlertCircle` |
-| Info | `Info` |
-| Export | `Download` |
+| Campaigns      | `Send`          |
+| Follow-ups     | `Calendar`      |
+| Reports        | `BarChart3`     |
+| Settings       | `Settings`      |
+| Add            | `Plus`          |
+| Edit           | `Pencil`        |
+| Delete/Archive | `Trash2`        |
+| Search         | `Search`        |
+| Filter         | `Filter`        |
+| Checkmark      | `Check`         |
+| Cross/Cancel   | `X`             |
+| Calendar       | `Calendar`      |
+| Clock          | `Clock`         |
+| Exclamation    | `AlertCircle`   |
+| Info           | `Info`          |
+| Export         | `Download`      |
 
 ---
 
@@ -468,7 +477,7 @@ Salesperson reply:
 ```tsx
 const form = useForm({
   resolver: zodResolver(customerSchema),
-  defaultValues: { name: "", mobile: "", email: "" }
+  defaultValues: { name: "", mobile: "", email: "" },
 });
 
 const { control } = form;
@@ -489,9 +498,11 @@ const { control } = form;
   />
   <FormButtonContainer>
     <Button variant="secondary">Cancel</Button>
-    <Button type="submit" className="bg-primary">Save</Button>
+    <Button type="submit" className="bg-primary">
+      Save
+    </Button>
   </FormButtonContainer>
-</form>
+</form>;
 ```
 
 ### 10.2 Data Fetching Pattern (Server Components)
@@ -534,9 +545,7 @@ export async function archiveCustomer(id: string) {
 }
 
 // Client component
-<button onClick={() => archiveCustomer(customer.id)}>
-  Archive
-</button>
+<button onClick={() => archiveCustomer(customer.id)}>Archive</button>;
 ```
 
 ### 10.4 Real-time Subscription Pattern
@@ -550,14 +559,18 @@ export function useConversationRealtime(conversationId: string) {
     const supabase = createBrowserClient();
     const channel = supabase
       .channel(`messages:conv=${conversationId}`)
-      .on("postgres_changes", {
-        event: "INSERT",
-        schema: "public",
-        table: "messages",
-        filter: `conversation_id=eq.${conversationId}`,
-      }, (payload) => {
-        setMessages(prev => [...prev, payload.new]);
-      })
+      .on(
+        "postgres_changes",
+        {
+          event: "INSERT",
+          schema: "public",
+          table: "messages",
+          filter: `conversation_id=eq.${conversationId}`,
+        },
+        (payload) => {
+          setMessages((prev) => [...prev, payload.new]);
+        },
+      )
       .subscribe();
 
     return () => supabase.removeChannel(channel);
@@ -579,9 +592,11 @@ const statusConfig = {
   lost: { label: "Lost", class: "bg-red-100 text-red-800" },
 } as const;
 
-<span className={`inline-flex px-2 py-0.5 rounded text-xs font-medium ${statusConfig[status].class}`}>
+<span
+  className={`inline-flex px-2 py-0.5 rounded text-xs font-medium ${statusConfig[status].class}`}
+>
   {statusConfig[status].label}
-</span>
+</span>;
 ```
 
 ### 10.6 Error Boundary Pattern
@@ -602,7 +617,9 @@ export function ErrorBoundary({
     <div className="flex flex-col items-center justify-center h-96">
       <AlertCircle className="h-12 w-12 text-error mb-4" />
       <h2 className="text-xl font-semibold mb-2">Something went wrong</h2>
-      <p className="text-gray-600 mb-4">An error occurred while loading this page.</p>
+      <p className="text-gray-600 mb-4">
+        An error occurred while loading this page.
+      </p>
       <Button onClick={reset}>Try again</Button>
     </div>
   );
@@ -614,10 +631,12 @@ export function ErrorBoundary({
 ## 11. Component Inventory (To Build)
 
 ### Auth
+
 - `LoginForm`
 - `ProtectedRoute` / middleware
 
 ### Customers
+
 - `CustomerTable`
 - `CustomerFilters`
 - `CustomerSearch`
@@ -629,6 +648,7 @@ export function ErrorBoundary({
 - `ImportSummary` (import result)
 
 ### Dashboard
+
 - `AdminDashboard`
 - `SalespersonDashboard`
 - `StatCard`
@@ -637,6 +657,7 @@ export function ErrorBoundary({
 - `TodayFollowupsList`
 
 ### Customer 360
+
 - `CustomerHeader`
 - `Customer360Tabs`
 - `OverviewTab`
@@ -647,6 +668,7 @@ export function ErrorBoundary({
 - `StatusDropdown`
 
 ### WhatsApp Inbox
+
 - `ConversationList`
 - `ConversationView`
 - `MessageBubble`
@@ -656,6 +678,7 @@ export function ErrorBoundary({
 - `ConversationActions` (status, note, follow-up, assign)
 
 ### Campaigns
+
 - `CampaignTable`
 - `CampaignWizard` (multi-step)
 - `AudienceSelector`
@@ -668,20 +691,24 @@ export function ErrorBoundary({
 - `TemplateForm`
 
 ### Follow-ups
+
 - `FollowUpTable`
 - `CreateFollowUpForm`
 - `FollowUpActions` (complete, reassign)
 - `FollowUpFilters`
 
 ### Notes
+
 - `NoteList`
 - `NoteEditor`
 
 ### Activities
+
 - `ActivityTimeline`
 - `ActivityItem`
 
 ### Reports
+
 - `CampaignReport`
 - `CustomerStatusReport`
 - `SalespersonActivityReport`
@@ -690,6 +717,7 @@ export function ErrorBoundary({
 - `ExportButton`
 
 ### Shared
+
 - `DataTable` (reusable table primitive)
 - `Pagination`
 - `SearchInput`
@@ -706,10 +734,7 @@ Add to `tailwind.config.js`:
 
 ```js
 module.exports = {
-  content: [
-    "./src/**/*.{js,ts,jsx,tsx}",
-    "./components/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./src/**/*.{js,ts,jsx,tsx}", "./components/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {

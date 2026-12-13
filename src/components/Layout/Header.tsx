@@ -17,7 +17,9 @@ export function Header({ className }: { className?: string }) {
       )}
     >
       <div className="flex items-center gap-3">
-        <span className="font-bold text-lg text-primary">TOHFAWALA</span>
+        <span className="font-bold text-lg text-primary">
+          Maimoon Enterprise
+        </span>
         <span className="text-xs font-semibold px-2 py-0.5 rounded bg-primary-100 text-primary uppercase tracking-wide">
           CRM
         </span>

@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tohfawala CRM",
-  description: "WhatsApp-centric B2B CRM for Tohfawala corporate gifts",
+  title: "Maimoon Enterprise CRM",
+  description:
+    "WhatsApp-centric B2B CRM for Maimoon Enterprise corporate gifts",
 };
 
 export default function RootLayout({
